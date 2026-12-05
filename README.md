@@ -1,4 +1,4 @@
-# PR-AUC 0.998, and It Only Detects One Attack Family
+# PR-AUC 0.998, and It Only Detects One Attack Family 
 
 **A SOC triage analysis of 1.11 million network flows.**
 
