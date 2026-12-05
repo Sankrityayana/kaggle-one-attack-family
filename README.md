@@ -119,3 +119,7 @@ as research use only.
    is CICIoT2023.
 3. Weight the loss by family frequency so rare attacks are not drowned.
 4. Close the loop: feed analyst confirmations back into training.
+
+---
+
+*Built as a portfolio project, December 2026.*
